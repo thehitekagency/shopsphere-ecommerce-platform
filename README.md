@@ -2,9 +2,9 @@
 
 <div align="center">
 
-# 🛍️ ShopSphere — Full-Stack E-Commerce App & Web Platform
+# ShopSphere: Full-Stack E-Commerce App & Web Platform
 
-### A complete online shopping experience — mobile app and website, working together seamlessly.
+### A complete online shopping experience: mobile app and website, working together smooth.
 
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
@@ -17,28 +17,28 @@
 
 ---
 
-## ✨ Overview
+## Overview
 
-**ShopSphere** is a complete e-commerce ecosystem — a beautifully designed mobile shopping app paired with a fast, SEO-friendly web store. Built for brands and retailers who want to sell anywhere their customers are, with a single, unified backend powering both experiences.
-
----
-
-## 💼 Why This Platform Attracts Customers (and Clients)
-
-- 🛒 **Seamless Shopping Experience** — Smooth browsing, cart, and checkout across mobile & web
-- 💳 **Secure & Flexible Payments** — Multiple payment options with safe, encrypted transactions
-- 📦 **Order Tracking & Management** — Real-time order status from purchase to delivery
-- 🔍 **Smart Search & Filters** — Customers find exactly what they want, fast
-- ⭐ **Reviews & Ratings** — Build trust with genuine customer feedback on every product
-- 🎯 **Personalized Recommendations** — Smart product suggestions to boost sales
-- 🏷️ **Discounts, Coupons & Promotions** — Built-in tools to run sales and drive conversions
-- 🔔 **Push & Email Notifications** — Cart reminders, order updates, and promotional alerts
-- 📊 **Admin & Analytics Dashboard** — Manage products, orders, and view sales insights in real time
-- 🌐 **Unified Mobile + Web Experience** — One backend, one inventory, consistent experience everywhere
+**ShopSphere** is a complete e-commerce ecosystem: a beautifully designed mobile shopping app paired with a fast, SEO-friendly web store. Built for brands and retailers who want to sell anywhere their customers are, with a single, unified backend powering both experiences.
 
 ---
 
-## 🧱 How It Works
+## Why This Platform Attracts Customers (and Clients)
+
+- **Smooth Shopping Experience**: Smooth browsing, cart, and checkout across mobile & web
+- **Secure & Flexible Payments**: Multiple payment options with safe, encrypted transactions
+- **Order Tracking & Management**: Real-time order status from purchase to delivery
+- **Smart Search & Filters**: Customers find exactly what they want, fast
+- **Reviews & Ratings**: Build trust with genuine customer feedback on every product
+- **Personalized Recommendations**: Smart product suggestions to boost sales
+- **Discounts, Coupons & Promotions**: Built-in tools to run sales and drive conversions
+- **Push & Email Notifications**: Cart reminders, order updates, and promotional alerts
+- **Admin & Analytics Dashboard**: Manage products, orders, and view sales insights in real time
+- **Unified Mobile + Web Experience**: One backend, one inventory, consistent experience everywhere
+
+---
+
+## How It Works
 
 | Feature | Experience |
 |---|---|
@@ -50,7 +50,7 @@
 
 ---
 
-## 🛠️ Tech Stack (Under the Hood)
+## Tech Stack (Under the Hood)
 
 **Mobile App:** React Native (single codebase for iOS & Android)
 **Web Platform:** Next.js (fast, SEO-optimized storefront)
@@ -58,11 +58,11 @@
 **Database:** PostgreSQL for reliable product, order, and customer data
 **Cloud Infrastructure:** AWS for secure, scalable hosting that handles traffic spikes with ease
 
-This architecture means the **same inventory, pricing, and orders sync instantly** across mobile and web — no double work, no inconsistencies.
+This architecture means the **same inventory, pricing, and orders sync instantly** across mobile and web: no double work, no inconsistencies.
 
 ---
 
-## 🎯 Who This Is For
+## Who This Is For
 
 - Retail brands launching an online store
 - Businesses wanting both a mobile app and website from one system
@@ -70,27 +70,27 @@ This architecture means the **same inventory, pricing, and orders sync instantly
 
 ---
 
-## 🤝 Let's Build Yours
+## Let's Build Yours
 
-This project showcases a production-ready e-commerce platform. If you're looking to launch your own online store — app and web, fully customized to your brand — I can design and build it end-to-end.
+This project showcases a production-ready e-commerce platform. If you're looking to launch your own online store: app and web, fully customized to your brand: I can design and build it end-to-end.
 
 ---
 
-## 👨‍💻 About the Developer
+## ‍ About the Developer
 
-**Haseeb P.** — Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
+**Haseeb P.**: Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
 
-I help founders and businesses turn complex ideas into seamless, scalable digital products — without wasting time or money on poor execution.
+I help founders and businesses turn complex ideas into smooth, scalable digital products: without wasting time or money on poor execution.
 
 **Why Work With Me?**
 
-- 🏆 **10+ Years of Experience** leading UI/UX design & product development
-- 📱 **2M+ Users** interacting with mobile/web apps I've designed & built
-- 🔁 **End-to-End Delivery** — from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
-- ⚙️ **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
-- 🧰 **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
+- **10+ Years of Experience** leading UI/UX design & product development
+- **2M+ Users** interacting with mobile/web apps I've designed & built
+- **End-to-End Delivery**: from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
+- **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
+- **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
 
-📧 **Email:** ha33267@gmail.com
+ **Email:** ha33267@gmail.com
 
-> 💬 Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
+> Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
 
